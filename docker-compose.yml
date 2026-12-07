@@ -1,0 +1,6 @@
+services:
+  forecast:
+    build: ./prototype
+    container_name: forecast-prototype
+    volumes:
+      - ./output:/output

@@ -1,0 +1,25 @@
+{
+  "availability": {
+    "single_percent": 97.037,
+    "ha_percent": 99.982,
+    "downtime_single_h": 259.5,
+    "downtime_ha_h": 1.54
+  },
+  "tco_rub": {
+    "On-prem": {
+      "capex": 8100000,
+      "opex_year": 7170000,
+      "tco": 29610000
+    },
+    "Cloud": {
+      "capex": 0,
+      "opex_year": 9000000,
+      "tco": 27000000
+    },
+    "Hybrid": {
+      "capex": 4100000,
+      "opex_year": 7730000,
+      "tco": 27290000
+    }
+  }
+}
